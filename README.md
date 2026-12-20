@@ -1,11 +1,4 @@
-## Hi there 👋
-
-<!--
-**RadinDrake/RadinDrake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...# Hi, I'm Radin Rahimi 👋
+# Hi, I'm Radin Rahimi 👋
 
 ### Computer Engineering Student | Aspiring Software Engineer
 
@@ -48,11 +41,3 @@ I'm a Computer Engineering student passionate about understanding how computers 
 
 - GitHub: [@RadinDrake](https://github.com/RadinDrake)
 - Email: radinrahimi2006@gmail.com
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
